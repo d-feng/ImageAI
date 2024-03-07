@@ -2,7 +2,8 @@
 
 This repository is created for the paper:
 Deep Learning-based radiomic features predicts decline of Forced Vital Capacity in adults with Idiopathic Pulmonary Fibrosis 
-Purpose
+Purpose.
+
 Idiopathic pulmonary fibrosis (IPF) is a progressive, life-threatening, interstitial lung disease of unknown etiology. IPF is characterized by progressive interstitial fibrosis caused by the thickening and scarring of the lung. The average life expectancy of an IPF patient after diagnosis is 3-4 years. Unfortunately, the speed of disease progression has high variance and doctors are currently not able to easily tell if an IPF patient’s lungs will achieve long-term stability or rapidly deteriorate. Currently forced vital capacity (FVC) is the best indicator of IPF disease progression. FVC is a lung function test which measures the amount of air that can be forcibly exhaled from your lungs after taking the deepest breath possible. We are mainly interested in visual markers of IPF and will study the efficacy of various visual features. 
 
 <p align="center">
